@@ -447,6 +447,7 @@
 .cart-price {
   font-weight: 700;
   color: #0d3b66;
+  white-space: nowrap;
 }
 
 .btn-small-remove {
